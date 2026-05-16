@@ -1,0 +1,68 @@
+{
+    "Harish": {
+        "gender": "Male",
+        "parents": [
+            "shridhar",
+            "sumitra"
+        ],
+        "children": [],
+        "spouse": null
+    },
+    "shridhar": {
+        "gender": "Male",
+        "parents": [
+            "balakrishna",
+            "vijayalaxmi"
+        ],
+        "children": [
+            "Harish",
+            "vaishnavi",
+            "radhika"
+        ],
+        "spouse": "sumitra"
+    },
+    "sumitra": {
+        "gender": "Male",
+        "parents": [],
+        "children": [
+            "Harish",
+            "vaishnavi",
+            "radhika"
+        ],
+        "spouse": "shridhar"
+    },
+    "vaishnavi": {
+        "gender": "Female",
+        "parents": [
+            "shridhar",
+            "sumitra"
+        ],
+        "children": [],
+        "spouse": null
+    },
+    "radhika": {
+        "gender": "Female",
+        "parents": [
+            "shridhar",
+            "sumitra"
+        ],
+        "children": [],
+        "spouse": null
+    },
+    "balakrishna": {
+        "gender": "Male",
+        "parents": [],
+        "children": [
+            "shridhar"
+        ],
+        "spouse": "vijayalaxmi"
+    },
+    "vijayalaxmi": {
+        "gender": "Female",
+        "parents": [],
+        "children": [
+            "shridhar"
+        ],
+        "spouse": "balakrishna"
+    }
+}

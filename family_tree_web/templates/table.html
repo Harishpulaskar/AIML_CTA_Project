@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Family Table</title>
+
+<style>
+
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: lightblue;
+}
+
+a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Family Information Table</h1>
+
+<table>
+
+<tr>
+
+    <th>Name</th>
+    <th>Gender</th>
+    <th>Parents</th>
+    <th>Children</th>
+    <th>Spouse</th>
+
+</tr>
+
+{% for person in people %}
+
+<tr>
+
+<td>{{ person }}</td>
+
+<td>{{ people[person]['gender'] }}</td>
+
+<td>{{ people[person]['parents'] }}</td>
+
+<td>{{ people[person]['children'] }}</td>
+
+<td>{{ people[person]['spouse'] }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">Go Back</a>
+
+</body>
+</html>

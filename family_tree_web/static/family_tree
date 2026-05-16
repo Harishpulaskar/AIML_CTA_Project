@@ -1,0 +1,12 @@
+// Family Tree
+digraph {
+	rankdir=TB
+	node [color=lightblue shape=box style=filled]
+	Harish [label=Harish color=lightgreen style=filled]
+	shridhar [label=shridhar color=lightgreen style=filled]
+	Harish [label=Harish color=lightgreen style=filled]
+	shridhar -> Harish
+	sumitra [label=sumitra color=pink style=filled]
+	Harish [label=Harish color=lightgreen style=filled]
+	sumitra -> Harish
+}

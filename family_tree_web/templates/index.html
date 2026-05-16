@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>AI Family Tree System</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px;
+            background: darkblue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        a {
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        pre {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>AI Family Tree Knowledge System</h1>
+
+<!-- Add Person -->
+
+<div class="box">
+
+<h2>Add Person</h2>
+
+<form action="/add_person" method="post">
+
+    <input type="text"
+           name="name"
+           placeholder="Enter Name"
+           required>
+
+    <select name="gender">
+
+        <option>Male</option>
+        <option>Female</option>
+
+    </select>
+
+    <button type="submit">Add Person</button>
+
+</form>
+
+</div>
+
+<!-- Add Parent Child -->
+
+<div class="box">
+
+<h2>Add Parent-Child Relationship</h2>
+
+<form action="/add_parent_child" method="post">
+
+    <input type="text"
+           name="parent1"
+           placeholder="Parent 1"
+           required>
+
+    <input type="text"
+           name="parent2"
+           placeholder="Parent 2"
+           required>
+
+    <input type="text"
+           name="child"
+           placeholder="Child Name"
+           required>
+
+    <button type="submit">Add Relationship</button>
+
+</form>
+
+</div>
+
+<!-- Add Spouse -->
+
+<div class="box">
+
+<h2>Add Husband-Wife Relationship</h2>
+
+<form action="/add_spouse" method="post">
+
+    <input type="text"
+           name="person1"
+           placeholder="Person 1"
+           required>
+
+    <input type="text"
+           name="person2"
+           placeholder="Person 2"
+           required>
+
+    <button type="submit">Add Spouse</button>
+
+</form>
+
+</div>
+
+<!-- Search Relationship -->
+
+<div class="box">
+
+<h2>Search Family Relationship</h2>
+
+<form action="/search_relationship" method="post">
+
+    <input type="text"
+           name="search_name"
+           placeholder="Enter Person Name"
+           required>
+
+    <button type="submit">Search</button>
+
+</form>
+
+{% if result %}
+
+<pre>{{ result }}</pre>
+
+{% endif %}
+
+</div>
+
+<!-- Operations -->
+
+<div class="box">
+
+<h2>Operations</h2>
+
+<a href="/table">Show Family Table</a>
+
+<a href="/graph">Show Family Graph</a>
+
+<a href="/save">Save Data</a>
+
+<a href="/load">Load Data</a>
+
+</div>
+
+</body>
+</html>
